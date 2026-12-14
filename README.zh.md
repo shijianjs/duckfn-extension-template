@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/static/img/logo.svg" alt="my_extension logo" width="180" />
+</div>
+
 [English](README.md) | [简体中文](README.zh.md)
 
 # my_extension
